@@ -1,0 +1,64 @@
+/* ID selector */
+#page {
+    background-color: #f4f4f4;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header styling using class selector */
+.site-header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    border-bottom: 4px solid #1abc9c;
+}
+
+/* Navigation bar */
+nav {
+    background-color: #34495e;
+    padding: 10px;
+    text-align: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #1abc9c;
+}
+
+/* Main content section */
+.content-section {
+    padding: 80px;
+    margin: 20px;
+    background-color: white;
+    border: 2px solid #ddd;
+}
+
+/* Article text styling */
+article h2 {
+    font-family: Georgia, serif;
+    color: #2c3e50;
+}
+
+article p {
+    font-family: Verdana, sans-serif;
+    color: #333;
+    line-height: 1.5;
+}
+
+/* Footer styling */
+footer {
+    background-color: #2c3e50;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    border-top: 4px solid #1abc9c;
+    align-items: baseline;
+}
